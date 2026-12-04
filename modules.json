@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1758,8 +1759,8 @@
       "name": "Değer İkon Şerit — ince koyu bant, ayraçlı satır içi değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -1998,8 +1999,8 @@
       "name": "Ekip Petek — altıgen portrelerle bal peteği",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "accent": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2130,50 +2131,72 @@
           "ar": "ماذا يقول عملاؤنا؟"
         },
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Yorumlar",
+          "en": "Reviews",
+          "ar": "التقييمات"
+        },
+        "title": {
+          "tr": "Müşterilerimiz ne diyor?",
+          "en": "What our clients say",
+          "ar": "ماذا يقول عملاؤنا؟"
+        },
+        "description": {
+          "tr": "Kurgusal demo yorumlar.",
+          "en": "Fictional demo reviews.",
+          "ar": "تقييمات تجريبية افتراضية."
+        }
       },
       "data": [
         {
-          "alinti": {
-            "tr": "Renk istediğim tonda çıktı.",
-            "en": "The colour came out in exactly the tone I wanted.",
-            "ar": "خرجت الصبغة بالدرجة التي أردتها تمامًا."
-          },
-          "ad": "Ayşe T.",
-          "unvan": {
+          "name": "Ayşe T.",
+          "role": {
             "tr": "Müşteri",
             "en": "Client",
             "ar": "عميلة"
           },
-          "puan": 5
+          "rating": 5,
+          "img": "",
+          "text": {
+            "tr": "Renk istediğim tonda çıktı.",
+            "en": "The colour came out in exactly the tone I wanted.",
+            "ar": "خرجت الصبغة بالدرجة التي أردتها تمامًا."
+          }
         },
         {
-          "alinti": {
-            "tr": "Gelin saçı gün boyunca dağılmadı.",
-            "en": "My bridal hairstyle held all day.",
-            "ar": "ثبتت تسريحة العروس طوال اليوم."
-          },
-          "ad": "Derya B.",
-          "unvan": {
+          "name": "Derya B.",
+          "role": {
             "tr": "Gelin",
             "en": "Bride",
             "ar": "عروس"
           },
-          "puan": 5
+          "rating": 5,
+          "img": "",
+          "text": {
+            "tr": "Gelin saçı gün boyunca dağılmadı.",
+            "en": "My bridal hairstyle held all day.",
+            "ar": "ثبتت تسريحة العروس طوال اليوم."
+          }
         },
         {
-          "alinti": {
-            "tr": "Randevu saatine uyuldu; sakal şekli tam istediğim gibi.",
-            "en": "The appointment started on time; my beard shape is just as I wanted.",
-            "ar": "بدأ الموعد في وقته وجاء شكل اللحية كما أردت."
-          },
-          "ad": "İ. Şahin.",
-          "unvan": {
+          "name": "İ. Şahin.",
+          "role": {
             "tr": "Müşteri",
             "en": "Client",
             "ar": "عميل"
           },
-          "puan": 4
+          "rating": 4,
+          "img": "",
+          "text": {
+            "tr": "Randevu saatine uyuldu; sakal şekli tam istediğim gibi.",
+            "en": "The appointment started on time; my beard shape is just as I wanted.",
+            "ar": "بدأ الموعد في وقته وجاء شكل اللحية كما أردت."
+          }
         }
       ],
       "category": "testimonial",
@@ -2857,7 +2880,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-ekip-1.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Sakal & Saç",
@@ -3107,7 +3130,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Randevu formunu doldurun; en kısa sürede dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the appointment form; we reply as soon as we can. No data is stored on this demo site.",
+          "ar": "املأ نموذج الموعد وسنردّ في أقرب وقت. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420240102",
